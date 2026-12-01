@@ -39,9 +39,18 @@ written at collection time.
 
 ## 3. Vendor and coordinator correspondence — `correspondence/`
 
-13 `.eml` files, exported as raw MIME directly from the mail store. They were **not**
-retyped, so DKIM signatures remain verifiable and any third party can confirm the dates,
-headers and content independently.
+15 `.eml` files, exported as raw MIME directly from the mail store. They were **not**
+retyped, so the headers, dates and content can be confirmed independently.
+
+> **What is and is not cryptographically verifiable here.** The messages *received*
+> (02, 03, 05, 07, 09, 12, 13) carry the sender's `DKIM-Signature` plus this mailbox's
+> `Authentication-Results`, so they are verifiable as genuinely from `minitool.com` and
+> `cert.org` — including every admission the vendor made. The messages *sent* (01, 04, 06,
+> 08, 10, 11, 14, 15) are the copies kept in Sent, which exist before the provider signs on
+> egress, so they carry no DKIM of their own. They are records of what was written and when.
+> For 01 through 11 that is underwritten anyway, because the vendor's signed replies quote
+> them and chain to them by `In-Reply-To`. Messages 14 and 15 received no reply, so they rest
+> on this mailbox's own record.
 
 | # | Date | Direction | What it establishes |
 |---|---|---|---|
@@ -58,6 +67,8 @@ headers and content independently.
 | 11 | 2026-10-05 | → vendor | Conditions not met; extension lapses; date returns to 2026-11-29. |
 | 12 | 2026-10-06 | ← CERT/CC | Automated receipt, VRF#26-10-JKTZP. |
 | 13 | 2026-10-06 | ← CERT/CC | Declined to handle the case. |
+| 14 | 2026-11-18 | → vendor | **Final pre-publication notice.** States 5.0 verified still affected on a clean install, with the rebuilt-binary finding; invites correction of anything factually wrong before the disclosure date; repeats that no working exploit will be published. The message that makes "they were warned about 5.0" provable. |
+| 15 | 2026-12-01 | → vendor | Publication notice. Confirms publishing two days past the stated date, with nothing else changed, and repeats the offer to correct errors publicly. |
 
 Class: **PRIVATE** as files. The *facts* in them are PUBLIC and appear in the advisory
 timeline. Publishing raw mail would expose a named support employee for no added value.

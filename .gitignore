@@ -124,7 +124,6 @@ image/*.jpeg
 # Draft posts, release notes and helper scripts written while preparing the
 # release. Working material, not findings.
 outputs/
-Claude outputs/
 *-draft.txt
 fd-post.txt
 RELEASE-NOTES.md
