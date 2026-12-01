@@ -1,0 +1,8 @@
+﻿
+  TCP    0.0.0.0:6666           0.0.0.0:0              LISTENING       4072
+  TCP    0.0.0.0:8080           0.0.0.0:0              LISTENING       4072
+  TCP    [::]:6666              [::]:0                 LISTENING       4072
+  TCP    [::]:8080              [::]:0                 LISTENING       4072
+
+
+

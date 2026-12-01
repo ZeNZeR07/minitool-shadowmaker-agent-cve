@@ -1,0 +1,11 @@
+﻿
+
+DisplayName     : MiniTool ShadowMaker PW Edition
+DisplayVersion  : 5.0
+Publisher       : MiniTool Software Limited
+InstallDate     : 20261031
+InstallLocation : C:\Program Files\MiniTool ShadowMaker\
+
+
+
+

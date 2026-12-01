@@ -1,0 +1,8 @@
+﻿
+LocalAddress LocalPort OwningProcess ProcessName 
+------------ --------- ------------- ----------- 
+::                8080          4072 AgentService
+::                6666          4072 AgentService
+
+
+

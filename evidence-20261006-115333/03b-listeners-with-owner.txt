@@ -1,0 +1,21 @@
+﻿
+
+LocalAddress  : ::
+LocalPort     : 6666
+State         : Listen
+OwningProcess : 3544
+ProcessName   : AgentService
+ProcessPath   : C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+RunsAs        : NT AUTHORITY\SYSTEM
+
+LocalAddress  : ::
+LocalPort     : 8080
+State         : Listen
+OwningProcess : 3544
+ProcessName   : AgentService
+ProcessPath   : C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+RunsAs        : NT AUTHORITY\SYSTEM
+
+
+
+

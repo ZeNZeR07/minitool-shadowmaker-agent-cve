@@ -1,0 +1,29 @@
+﻿===== C:\Program Files\MiniTool ShadowMaker\cfg\license.ini =====
+[Effective]
+start_date=2017-01-01
+expire_date=2017-04-01
+md5_code=60f9ce24c28019cbf83fcffeeebb5727
+product_website=http://www.minitool.com/
+
+
+===== C:\Program Files\MiniTool ShadowMaker\builder_config.ini =====
+[General]
+ExcludeFiles=1.abc, x23.123
+ExcludeDirs=1.abc, x23.123
+LinuxBuilderPath=
+WinpeMainProgramFileName=system_backup_gui.exe
+WinpeMainProgramFileIcon=
+WinpeMainProgramName=MiniTool ShadowMaker
+WinpeMainProgramText=
+LinuxDataFileCount=0
+Linux32bitDataFilePaths=
+Linux64bitDataFilePaths=
+Linux32DataFileURLs=
+Linux64DataFileURLs=
+Linux32DataFileSizes=0, 0
+Linux64DataFileSizes=0, 0
+Country=44
+Language=2052
+USBHardDisk=true
+
+

@@ -1,0 +1,25 @@
+﻿[
+    {
+        "DisplayName":  "AgentService.exe",
+        "Enabled":  1,
+        "Direction":  1,
+        "Action":  2,
+        "Profile":  4,
+        "RemoteAddress":  "Any",
+        "LocalPort":  "Any",
+        "Protocol":  "TCP",
+        "Security":  0
+    },
+    {
+        "DisplayName":  "AgentService.exe",
+        "Enabled":  1,
+        "Direction":  1,
+        "Action":  2,
+        "Profile":  4,
+        "RemoteAddress":  "Any",
+        "LocalPort":  "Any",
+        "Protocol":  "UDP",
+        "Security":  0
+    }
+]
+

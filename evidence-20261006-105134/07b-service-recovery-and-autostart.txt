@@ -1,0 +1,23 @@
+﻿=== sc.exe qc MTAgentService ===
+[SC] QueryServiceConfig SUCCESS
+
+SERVICE_NAME: MTAgentService
+        TYPE               : 110  WIN32_OWN_PROCESS (interactive)
+        START_TYPE         : 2   AUTO_START
+        ERROR_CONTROL      : 1   NORMAL
+        BINARY_PATH_NAME   : "C:\Program Files\MiniTool ShadowMaker\AgentService.exe"
+        LOAD_ORDER_GROUP   : 
+        TAG                : 0
+        DISPLAY_NAME       : MTAgentService
+        DEPENDENCIES       : 
+        SERVICE_START_NAME : LocalSystem
+
+=== sc.exe qfailure MTAgentService ===
+[SC] QueryServiceConfig2 SUCCESS
+
+SERVICE_NAME: MTAgentService
+        RESET_PERIOD (in seconds)    : 0
+        REBOOT_MESSAGE               : 
+        COMMAND_LINE                 : 
+
+

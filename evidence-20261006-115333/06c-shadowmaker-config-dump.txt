@@ -1,0 +1,218 @@
+﻿===== C:\Program Files\MiniTool ShadowMaker\cfg\config.ini  (167 bytes, modified 04/04/2022 05:26:06) =====
+[Network]
+agent_local_server_name=AgentLocalServer
+scheduler_local_server_name=SchedulerLocalServer
+tcp_server_port=8080
+[TriggerFire]
+date_time_fire_type=2
+
+
+
+
+===== C:\Program Files\MiniTool ShadowMaker\cfg\license.ini  (145 bytes, modified 04/04/2022 05:26:06) =====
+[Effective]
+start_date=2017-01-01
+expire_date=2017-04-01
+md5_code=60f9ce24c28019cbf83fcffeeebb5727
+product_website=http://www.minitool.com/
+
+
+===== C:\Program Files\MiniTool ShadowMaker\cfg\mailconfig.ini  (334 bytes, modified 04/04/2022 05:26:06) =====
+[EmailConfig]
+enable_email_notification=0
+mail_recipients=
+
+[ServerConfig]
+smtp_server_address=
+smtp_server_port=0
+smtp_server_encryption_type=0
+stmp_authentication=0
+login_use_name=
+login_password=@ByteArray()
+
+[MimeEmail]
+mail_sender=
+mail_subject=
+
+[AdditionalSetting]
+operation_successful=0
+operation_failure=0
+
+
+===== C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\config.ini  (220 bytes, modified 10/15/2024 10:24:40) =====
+[Network]
+agent_local_server_name=AgentLocalServer
+scheduler_local_server_name=SchedulerLocalServer
+tcp_server_port=6060
+tcp_server_code=88
+[TriggerFire]
+date_time_fire_type=2
+[Operation]
+operation_execute_type=1
+
+===== C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\convpixel.ini  (104 bytes, modified 10/15/2024 10:24:40) =====
+[InternalServices]
+serviceAddress=http://tracking.minitool.com/backup/is-tracking.php
+purchaseCall=0
+
+
+===== C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\license.ini  (170 bytes, modified 10/15/2024 10:24:40) =====
+[Effective]
+start_date=2017-10-30
+expire_date=2018-03-29
+md5_code=9d256b47cc4f2706ade2188408ee9e3b
+product_website=http://www.minitool.com/backup/system-backup.html
+
+
+===== C:\Program Files\MiniTool ShadowMaker\builder_config.ini  (443 bytes, modified 05/08/2025 12:43:08) =====
+[General]
+ExcludeFiles=1.abc, x23.123
+ExcludeDirs=1.abc, x23.123
+LinuxBuilderPath=
+WinpeMainProgramFileName=system_backup_gui.exe
+WinpeMainProgramFileIcon=
+WinpeMainProgramName=MiniTool ShadowMaker
+WinpeMainProgramText=
+LinuxDataFileCount=0
+Linux32bitDataFilePaths=
+Linux64bitDataFilePaths=
+Linux32DataFileURLs=
+Linux64DataFileURLs=
+Linux32DataFileSizes=0, 0
+Linux64DataFileSizes=0, 0
+Country=44
+Language=2052
+USBHardDisk=true
+
+===== C:\Program Files\MiniTool ShadowMaker\crashrpt_lang.ini  (8214 bytes, modified 04/04/2022 05:26:06) =====
+[Settings]
+AuthorName=
+AuthorEmail=
+Language=English
+RTLReading=0
+CrashRptVersion=1403
+
+[MainDlg]
+DlgCaption=Error Report
+HeaderText=%s has stopped working
+SubHeaderText=Please send us this error report (%s) to help fix the problem and improve this software.
+WhatDoesReportContain=What does this report contain?
+ProvideAdditionalInfo=Provide additional info about the problem (recommended).
+YourEmail=Your E-mail:
+DescribeProblem=Describe in a few words what you were doing when the error occurred:
+MyConsent=By pressing the “Send report” button, I confirm that I am familiar with the contents of the report and accept the terms of the Privacy Policy.
+MyConsent2=By pressing the “Send report” button, I confirm that I am familiar with the contents of the report.
+PrivacyPolicy=Privacy Policy
+InvalidEmailCaption=Invalid E-mail 
+InvalidEmailText=Please specify a valid E-mail address, for example, name@hotmail.com.
+SendReport=Send report
+CloseTheProgram=Close the program
+RestartApp=Restart %s after this window is closed.
+OtherActions=Other actions…
+SendReportLater=Close the program and send report later
+
+[DetailDlg]
+DlgCaption=Error Report Details
+DoubleClickAnItem=Double-click an item to open it with an appropriate program.
+FieldName=Name
+FieldDescription=Description
+FieldSize=Size
+Preview=Preview
+PrivacyPolicy=Privacy Policy
+Close=Close
+Export=Export…
+NoDataToDisplay=No data to display
+PreviewAuto=Auto
+PreviewText=Text
+PreviewHex=Hex
+PreviewImage=Image
+PreviewVideo=Video
+Encoding=Text encoding
+DescCrashDump=Crash Minidump
+DescXML=Crash Description XML
+DescScreenshot=Desktop Screenshot
+DescRegKey=Registry Key Dump
+DescVideo=Desktop Video Capture
+Open=Open
+DeleteSelected=Delete Selected File(s)
+AttachMoreFiles=Attach More File(s)…
+           
+[ProgressDlg]
+DlgCaption=%s - Sending Error Report
+DlgCaption2=%s has stopped working
+DlgCaptionExport = %s - Exporting Error Report
+CollectingCrashInfo=Collecting information about the problem…
+CompressingFiles=Compressing error report files…
+StatusText= The error report is now being sent (attempt %d of 3)…
+ConfirmLaunchEmailClient=The error report can be sent using your default E-mail program (%s).\nTo run the E-mail program, Press “OK”, otherwise press “Cancel”.
+CompletedWithErrors=Completed with errors. Press Close to close this window.
+ExportedWithErrors=Export completed with errors. Press Close to close this window.
+CopySelectedLines=Copy selected lines
+CopyTheWholeLog=Copy the whole log
+Cancel=Cancel
+Cancelling=Cancelling…
+Close=Close
+
+[ResendDlg]
+DlgCaption=%s - Send Error Reports
+BalloonCaption=%s - Error Reports
+BalloonText=Some errors occurred in %s recently. Click here to send error reports now.
+ColumnCreationDate=Creation Date
+ColumnSize=Size
+ColumnStatus=Status
+ClickForDetails=Double-click an item to see details.
+SelectedSize=Items selected: %d. Total size: %s.
+SendNow=Send now
+ShowLog=Show log
+MyConsent=By pressing the “Send report” button, I confirm that I am familiar with the contents of selected reports and accept the terms of the Privacy Policy.
+MyConsent2=By pressing the “Send report” button, I confirm that I am familiar with the contents of selected reports.
+PopupShow=Show
+PopupExit=Exit
+PopupRemindLater=Close this window, but remind me later
+PopupNeverRemind=Close this window and never remind again
+StatusPending=Pending
+StatusInProgress=In progress…
+StatusSucceeded=Succeeded
+StatusFailed=Failed
+CurrentAction=Current action:
+DeliveryingReports=Delivering error reports…
+DeliverySucceeded=Error reports were delivered successfully.
+DeliveryFailed=Error report delivery completed with errors.
+SelectAll=Select all
+DeselectAll=Deselect all
+DeleteSelected=Delete selected
+DeleteAll=Delete all
+
+[VideoRecDlg]
+DlgCaption=%s - Screen Video Capture
+Text=%s is going to start video capture of your screen to help better understand and fix errors that occur in this software. Note that screen capture may reduce performance of your computer. To continue, click the 'Allow' button.
+Allow=Allow
+Cancel=Cancel
+
+===== C:\Program Files\MiniTool ShadowMaker\drivers_config.ini  (38 bytes, modified 06/29/2022 07:50:56) =====
+[General]
+EnableHighDpiScaling=true
+
+
+===== C:\Program Files\MiniTool ShadowMaker\lang.ini  (22 bytes, modified 10/24/2019 05:33:38) =====
+[General]
+language=31
+
+===== C:\Program Files\MiniTool ShadowMaker\new_features_config.ini  (35 bytes, modified 01/16/2024 06:19:44) =====
+[General]
+HasNewToolFeature=true
+
+
+===== C:\Program Files\MiniTool ShadowMaker\Winpeshl.ini  (103 bytes, modified 04/04/2022 05:26:06) =====
+
+[LaunchApps]
+"X:\Program Files\MTPELoader.exe"
+"%SYSTEMDRIVE%\Windows\System32\cmd.exe"
+
+
+
+
+
+
+
+

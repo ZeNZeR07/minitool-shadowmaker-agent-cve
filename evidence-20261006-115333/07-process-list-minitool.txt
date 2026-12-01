@@ -1,0 +1,20 @@
+﻿
+
+ProcessId      : 3544
+Name           : AgentService.exe
+ExecutablePath : C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+CommandLine    : "C:\Program Files\MiniTool ShadowMaker\AgentService.exe"
+
+ProcessId      : 4476
+Name           : SchedulerService.exe
+ExecutablePath : C:\Program Files\MiniTool ShadowMaker\SchedulerService.exe
+CommandLine    : "C:\Program Files\MiniTool ShadowMaker\SchedulerService.exe"
+
+ProcessId      : 9324
+Name           : partitionwizard.exe
+ExecutablePath : C:\Program Files\MiniTool Partition Wizard 13\partitionwizard.exe
+CommandLine    : "C:\Program Files\MiniTool Partition Wizard 13\partitionwizard.exe"
+
+
+
+

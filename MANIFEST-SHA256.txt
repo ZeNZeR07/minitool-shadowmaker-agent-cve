@@ -1,0 +1,75 @@
+﻿# SHA-256 manifest - minitool-shadowmaker-cve
+# Generated 2026-10-12, regenerated 2026-11-19. Covers every file in the case
+# folder EXCEPT the evidence-2026* collection folders, each of which carries its
+# own SHA256SUMS.txt written at collection time. Verify those in place.
+#
+# SCOPE: this manifest covers the complete working case folder, which is larger
+# than the public repository. Files held back from publication - correspondence,
+# packet captures, validation scripts, working notes - are listed here but are
+# absent from the public repo, so verifying this file against a clone will report
+# them as missing. That is expected. To verify the published material, use this
+# manifest against the full case folder, or verify each evidence-2026* folder
+# against its own SHA256SUMS.txt, which is self-contained.
+#
+# poc-scripts/ is represented here only by md2pdf.py, which is the original PDF
+# builder and not a validation script. The validation scripts and the RPC
+# transcripts under poc-scripts/ are deliberately absent, because this manifest
+# is published and listing their filenames would describe the PoC set.
+#
+# Verify on Windows:
+#   Get-Content MANIFEST-SHA256.txt | Where-Object {$_ -notmatch '^#'} | ForEach-Object {
+#     $h,$s,$f = ($_ -split '\s+',3); $a=(Get-FileHash $f.Trim() -Algorithm SHA256).Hash
+#     if ($a -ne $h.ToUpper()) { "MISMATCH: $f" } }
+#
+# 50 files
+
+a2324b2ce38558e1e337281082e1a1fa3901d7dd97d158db5158a81b75be40fc        5397  .gitignore
+d93af388d1314670b9051bb6a3eec606874aef2b625fc1b91b13271fa8e5d2cc       47125  advisory-as-sent-2026-08-31.pdf
+ec0080cf2860cc7095fc795985d6c35ec755cd91206c4436d7a767158a8538ce        2891  build-advisory-pdf.py
+6316b1d6e40a381c1c7b388d384a859666fb2e4483ad3511182d9374e2d2abd1       15139  cert-cc-form-fields.md
+68a6a96120fb379c87b742ffac91d286793393c559ea5682787f23a0e23e8957       12969  cert-cc-vince-submission.md
+20be86e19da9a848a97d82ebb184cd637521aa0e982fa21a3284f3815acc36c8       10675  collect-evidence.ps1
+20be86e19da9a848a97d82ebb184cd637521aa0e982fa21a3284f3815acc36c8       10675  collect-evidence-v2.ps1
+80d0a005d1e1024cbf090a0a34c982e8237fbd12a87887fe04a994608fd7dfb2       70713  correspondence/01-initial-report.eml
+5f0ad14746016e6c8f1b1fb6a755166c0417d7f83c5616c11f384bf84b3d9a3e       15636  correspondence/02-bounce-security-at-minitool.eml
+9f3c212be7449d16ba18ca82401a03d7fda363e8857605bc40aec6e82faae995       23721  correspondence/03-vendor-ack.eml
+94a76b8a8089320859d455e9333c845ace84e4b7482cf9540286c5be7e001ebd       24410  correspondence/04-followup-questions.eml
+a71cecc00af3e2839ae2fd34bffee865366b33fb059ee709d160e6470b77f73d       35328  correspondence/05-vendor-reply-2.eml
+d47e37bf592fb13d20c17b425855a7abe05ac8e3870a0a68ee827380aa9cf3f1       36993  correspondence/06-reply-decline-postponement.eml
+4872eb59f0cb8475a6842e81fdac95d989f241328ab6377befb91c5986bfa129       51363  correspondence/07-vendor-reply-3-h1-2027.eml
+4fa10a421bd46f966ea620afb575a4ed7258261175a335169a16ce4a06f9d46d       55107  correspondence/08-conditional-extension-proposal.eml
+4cd35fb59967186513c71c4f5820d43b94c360d6ee6ee8668fba6c59680e59e1       72983  correspondence/09-vendor-reply-4-prior-reporter.eml
+32acb8a10ae3472c4188d243147e8be93bb9b0f44c42a0b0b80a71b739703799       78375  correspondence/10-reply-conditions-restated.eml
+a62237af4e4e44af8e05e32d1deda94a5f7a8e35b8ae372c26702bbb65c5b97f       58504  correspondence/11-reply-conditions-lapsed.eml
+84b343ff84467a3b3bd03dd66a2f475e4031f898fa3dc38422caf550d7aaf381        6488  correspondence/12-certcc-ack-VRF26-10-JKTZP.eml
+9a5bcc1cefc9ea1397822907a5ae287545479ab1d75971cc4cbc41f4d2203869        6037  correspondence/13-certcc-declined-VRF26-10-JKTZP.eml
+48ab2912cece0d4a881186e6ba7fd28bd8d7edcdf029a73e33af55fffa0ea2bb       10236  correspondence/README.md
+dfdb953ac5ea14c761f1abf1f536df15c2dd7cbb7109bc51eca1afd18d9431c3        5739  CVE-submission-pack.md
+355f6a4d37627a59d9c254b9ff3884e57201a6d1034639af630f926b411d96ad       25419  disclosure-playbook.md
+96d68b15743593d05007805da79ff9e9cce22996260acca7572a4ffa7b653cb2       72504  disclosure-timeline-log.md
+0012bcbe3f9aa7562f5f4b220840992321e2ed8e7c83d4420f5d1c26c793e25c       12446  EVIDENCE-INDEX.md
+c1abcb422c70e88ea01cb4dc66aed7696f5e2b6c681ea0097425a060fb7fb7e1        9432  handoff-vm-5.0-verification.md
+a662b4be03bfb4b1fe3a05a2380346b46f5ea38218030bc38bb2450da97512a4       39868  image/545f51f6-2c0d-4e5d-8e2d-30a70f1074dc.jpg
+c438b957bd2e323312591f9e0f7595a929b75306bbdd81332ad9c81b9ec54884       39916  image/6bb04d2f-7cd8-4b7e-9470-0704d71e5e77.jpg
+f59c336d35a3aac0168c30c8e12bb8dcd819d9f668abf6d09bd9cab4e27199af     3254344  image/pw-free-online.exe
+9aeab0a49fe12114abf207bc3f1598c4acb822b293ad3cf20092e0e3c4c68c12     1372346  image/Screenshot 2026-09-01 005817.png
+bd979bcb0477e9db2dd377c90849882d7b9fe84d7cac54cd32b7fd790be51950      635728  image/Screenshot 2026-09-01 005839.png
+5a2b8e6d578cd4cc4c9e232afab02ce75cc3fbae93764b79ec752399d44c96c5      161798  image/Screenshot 2026-09-01 005942.png
+a91325c4749e2286e97d1e87faee63eddfa40de00f82b29126f565f42d2172cb      236295  image/Screenshot 2026-09-01 005948.png
+d8ab2e8b3d826ea9fd2833b21fdebf6a599ca5732d427b0b7fd4524865609492      173547  image/Screenshot 2026-09-01 005957.png
+dc01a8f73a1ce77fc36285cc0718a7d04701035785b2bcd27b4f3aad1787fee4      168210  image/Screenshot 2026-09-01 010015.png
+db35be97a65cad3a66eb8b291358c232bbe7fd0c8b3f141608967178fedd8cf4      166346  image/Screenshot 2026-09-01 010147.png
+05ca50a35ba49d5b4d75bd7a13ceda65475fa7b2933307eb4b146d496262a18e     1631675  image/Screenshot 2026-09-01 010207.png
+dda712dba9ae80ab86974b894ca3548ba98c1f0f9b12dd5432200fa154c901d2        7602  method-reference.md
+9b5ac4dc4e957d265c80eacb9dc75111df193d6f74bc5602848072e588a0d3b0       25026  MiniTool-ShadowMaker-Agent-advisory.md
+37062d14052483f8f25dad266035b5ee366339eab55f3c9cd7f8d58776a8e92b       83847  MiniTool-ShadowMaker-Agent-advisory.pdf
+aedfbd23cf2727da4e7c0221e2fdaed3b7c704ab8eb96b53e06c1d19b743861d      318265  minitool-shadowmaker-cve-cert-cc-package.zip
+9088da1b751d621924789a00a654e96bdd6c49f509cb94ec2261b1ee42d22a64        3430  mitre-cna-lr-cna-container.json
+1ab00501f6660cb2b4a57ca0e304146d3539bf147230e449e850bae4d4bb0e1d        8922  mitre-form-guide.md
+5176f6a5de872c3cac208991a57f024c39620681cc91054c03538dbd87611901      147740  pcap/clone666.pcapng
+5176f6a5de872c3cac208991a57f024c39620681cc91054c03538dbd87611901      147740  pcap/minitools.pcapng
+835cbc8f99e04a1fbd3a0b425cae4515cc0b6bd0cca91507857d4492b9a42895        2042  poc-scripts/md2pdf.py
+f59c336d35a3aac0168c30c8e12bb8dcd819d9f668abf6d09bd9cab4e27199af     3254344  pw-free-online.exe
+c77a817bfdf51740e6f6fc08be9e19a8d486fd47084bce27efb59d2213980ee3        3281  README.md
+96b2e031c406d137cf9dd99d4c4fe30d2437420a5c346ed330ff594ddbdae29e        2723  vendor-email-FINAL.md
+1a1527b536a9d2c2d9d2604a6e7ba5756cb4d27e80ea447eb377d760f859cd52        7031  vendor-email-LONG-alt.md

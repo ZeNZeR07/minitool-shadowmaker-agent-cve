@@ -1,0 +1,14 @@
+﻿
+
+Name        : MTAgentService
+DisplayName : MTAgentService
+State       : Running
+StartMode   : Auto
+StartName   : LocalSystem
+ProcessId   : 3124
+PathName    : "C:\Program Files\MiniTool ShadowMaker\AgentService.exe"
+Description : Agent service
+
+
+
+

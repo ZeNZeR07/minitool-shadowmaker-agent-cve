@@ -1,0 +1,113 @@
+﻿=== netsh advfirewall firewall show rule name=all verbose (filtered) ===
+
+  Action:                               Allow
+  
+> Rule Name:                            AgentService.exe
+  ----------------------------------------------------------------------
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Public
+  Grouping:                             
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             UDP
+  LocalPort:                            Any
+  RemotePort:                           Any
+  Edge traversal:                       No
+> Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+  InterfaceTypes:                       Any
+  Security:                             NotRequired
+  Rule source:                          Local Setting
+  Action:                               Allow
+  
+> Rule Name:                            AgentService.exe
+  ----------------------------------------------------------------------
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Public
+  Grouping:                             
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             TCP
+  LocalPort:                            Any
+  RemotePort:                           Any
+  Edge traversal:                       No
+> Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+  InterfaceTypes:                       Any
+  Security:                             NotRequired
+  Rule source:                          Local Setting
+  Action:                               Allow
+  
+  Rule Name:                            WinDbg
+  ----------------------------------------------------------------------
+  Description:                          WinDbg
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Domain,Private,Public
+  Grouping:                             {78E1CD88-49E3-476E-B926-580E596AD309}
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             UDP
+  LocalPort:                            Any
+  RemotePort:                           Any
+  Edge traversal:                       No
+
+
+
+
+=== netsh ... name="AgentService.exe" verbose ===
+
+Rule Name:                            AgentService.exe
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            In
+Profiles:                             Public
+Grouping:                             
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             UDP
+LocalPort:                            Any
+RemotePort:                           Any
+Edge traversal:                       No
+Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Allow
+
+Rule Name:                            AgentService.exe
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            In
+Profiles:                             Public
+Grouping:                             
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             TCP
+LocalPort:                            Any
+RemotePort:                           Any
+Edge traversal:                       No
+Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Allow
+Ok.
+
+
+=== firewall profile state ===
+
+Domain Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Private Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Public Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+Ok.
+
+

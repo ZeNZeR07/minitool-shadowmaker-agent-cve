@@ -1,0 +1,20 @@
+﻿
+
+ProcessId      : 3076
+Name           : SchedulerService.exe
+ExecutablePath : C:\Program Files\MiniTool ShadowMaker\SchedulerService.exe
+CommandLine    : "C:\Program Files\MiniTool ShadowMaker\SchedulerService.exe"
+
+ProcessId      : 3124
+Name           : AgentService.exe
+ExecutablePath : C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+CommandLine    : "C:\Program Files\MiniTool ShadowMaker\AgentService.exe"
+
+ProcessId      : 4116
+Name           : SMMonitor.exe
+ExecutablePath : C:\Program Files\MiniTool ShadowMaker\SMMonitor.exe
+CommandLine    : "C:\Program Files\MiniTool ShadowMaker\SMMonitor.exe"
+
+
+
+

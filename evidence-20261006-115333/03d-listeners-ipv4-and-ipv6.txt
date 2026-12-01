@@ -1,0 +1,8 @@
+﻿
+LocalAddress LocalPort OwningProcess ProcessName 
+------------ --------- ------------- ----------- 
+::                8080          3544 AgentService
+::                6666          3544 AgentService
+
+
+

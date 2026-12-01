@@ -1,0 +1,9 @@
+﻿Collected      : 2026-10-06 11:48:26 +07:00
+Hostname       : WIN10
+Collector      : zenzero
+Elevated       : False
+OS             : Microsoft Windows 10 Home
+OS build       : 19045
+OS install date: 09/23/2026 13:43:52
+Script purpose : read-only evidence capture for CVE coordination. No exploitation performed.
+

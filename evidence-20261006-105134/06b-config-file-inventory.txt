@@ -1,0 +1,22 @@
+﻿
+FullName                                                         Length LastWriteTime         
+--------                                                         ------ -------------         
+C:\Program Files\MiniTool Partition Wizard 13\builder_config.ini    429 8/29/2025 11:09:58 AM 
+C:\Program Files\MiniTool Partition Wizard 13\ceip.ini              124 10/6/2026 10:22:44 AM 
+C:\Program Files\MiniTool Partition Wizard 13\lang.ini               24 10/6/2026 10:22:44 AM 
+C:\Program Files\MiniTool Partition Wizard 13\Winpeshl.ini          103 8/29/2025 11:09:58 AM 
+C:\Program Files\MiniTool ShadowMaker\cfg\config.ini                167 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\cfg\license.ini               145 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\cfg\mailconfig.ini            334 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\config.ini          220 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\convpixel.ini       104 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\license.ini         170 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\builder_config.ini            443 5/8/2025 12:43:08 PM  
+C:\Program Files\MiniTool ShadowMaker\crashrpt_lang.ini            8214 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\drivers_config.ini             38 6/29/2022 7:50:56 AM  
+C:\Program Files\MiniTool ShadowMaker\lang.ini                       22 10/24/2019 5:33:38 AM 
+C:\Program Files\MiniTool ShadowMaker\new_features_config.ini        35 1/16/2024 6:19:44 AM  
+C:\Program Files\MiniTool ShadowMaker\Winpeshl.ini                  103 4/4/2022 5:26:06 AM   
+
+
+

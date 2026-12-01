@@ -1,0 +1,21 @@
+﻿
+
+LocalAddress  : ::
+LocalPort     : 6666
+State         : Listen
+OwningProcess : 3544
+ProcessName   : AgentService
+ProcessPath   : 
+RunsAs        : \
+
+LocalAddress  : ::
+LocalPort     : 8080
+State         : Listen
+OwningProcess : 3544
+ProcessName   : AgentService
+ProcessPath   : 
+RunsAs        : \
+
+
+
+

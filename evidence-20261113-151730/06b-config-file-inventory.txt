@@ -1,0 +1,27 @@
+﻿
+FullName                                                                                                                 Length LastWriteTime         
+--------                                                                                                                 ------ -------------         
+C:\Program Files\MiniTool Partition Wizard 13\ceip.ini                                                                      124 10/31/2026 6:30:09 PM 
+C:\Program Files\MiniTool Partition Wizard 13\lang.ini                                                                       24 10/31/2026 6:30:09 PM 
+C:\Program Files\MiniTool ShadowMaker\cfg\config.ini                                                                        167 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\cfg\license.ini                                                                       145 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\cfg\mailconfig.ini                                                                    334 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\Resources\icudtl.dat                                                             10505952 9/1/2020 7:02:34 PM   
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\config.ini                                                                  220 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\convpixel.ini                                                               104 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\WinPE\cfg\license.ini                                                                 170 10/15/2024 10:24:40 AM
+C:\Program Files\MiniTool ShadowMaker\builder_config.ini                                                                    443 5/8/2025 12:43:08 PM  
+C:\Program Files\MiniTool ShadowMaker\crashrpt_lang.ini                                                                    8214 4/4/2022 5:26:06 AM   
+C:\Program Files\MiniTool ShadowMaker\drivers_config.ini                                                                     38 6/29/2022 7:50:56 AM  
+C:\Program Files\MiniTool ShadowMaker\icudtl.dat                                                                       10207936 4/4/2022 5:26:08 AM   
+C:\Program Files\MiniTool ShadowMaker\lang.ini                                                                               22 10/24/2019 5:33:38 AM 
+C:\Program Files\MiniTool ShadowMaker\new_features_config.ini                                                                35 1/16/2024 6:19:44 AM  
+C:\Program Files\MiniTool ShadowMaker\unins000.dat                                                                       267815 10/31/2026 6:30:01 PM 
+C:\Program Files\MiniTool ShadowMaker\Winpeshl.ini                                                                          103 4/4/2022 5:26:06 AM   
+C:\Users\zenzero\AppData\Local\MinitoolLimited\experience_01.exe.WebView2\EBWebView\component_crx_cache\metadata.json        13 10/6/2026 10:22:53 AM 
+C:\Users\zenzero\AppData\Local\MinitoolLimited\experience_01.exe.WebView2\EBWebView\Crashpad\settings.dat                   288 11/13/2026 2:34:44 PM 
+C:\Users\zenzero\AppData\Local\MinitoolLimited\experience_01.exe.WebView2\EBWebView\Crashpad\throttle_store.dat              20 10/6/2026 10:22:43 AM 
+C:\Users\zenzero\AppData\Local\MinitoolLimited\experience_01.exe.WebView2\EBWebView\extensions_crx_cache\metadata.json       13 10/6/2026 10:23:29 AM 
+
+
+

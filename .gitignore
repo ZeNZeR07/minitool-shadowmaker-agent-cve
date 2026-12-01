@@ -1,0 +1,131 @@
+# .gitignore — minitool-shadowmaker-cve
+#
+# This repository will become public on the disclosure date. Everything excluded
+# here is excluded for a reason; read the reason before removing a line.
+#
+# git keeps history: a file committed once and deleted later is still in the
+# repository forever. These rules must be in place BEFORE the first commit.
+
+# ----------------------------------------------------------------------------
+# 1. Validation scripts — NEVER publish before a fix exists
+# ----------------------------------------------------------------------------
+# A written commitment was made to the vendor on 2026-08-31 and repeated in every
+# message since. Supplying these privately to a coordinator is fine; publishing
+# them is not.
+poc-scripts/
+*-poc.py
+*_poc.py
+
+# ----------------------------------------------------------------------------
+# 2. Vendor binaries — licensing, and no evidential value
+# ----------------------------------------------------------------------------
+# The installer's SHA-256 is recorded in EVIDENCE-INDEX.md, which is what the
+# evidence actually needs. Redistributing the vendor's own installer is not ours
+# to do.
+*.exe
+*.msi
+pw-free-online.exe
+image/pw-free-online.exe
+
+# ----------------------------------------------------------------------------
+# 3. Network captures — review before any of these are published
+# ----------------------------------------------------------------------------
+# A capture of the GUI talking to the agent contains the request format in a
+# directly reusable form, which is close to shipping a PoC. Un-ignore a specific
+# file only after reviewing it.
+pcap/
+*.pcap
+*.pcapng
+
+# ----------------------------------------------------------------------------
+# 4. Raw correspondence — facts are public, the files are not
+# ----------------------------------------------------------------------------
+# The timeline in the advisory carries every fact that matters. The raw mail also
+# carries a named support employee's details, for no added value.
+correspondence/
+*.eml
+
+# ----------------------------------------------------------------------------
+# 5. The coordinator submission archive — contains poc-scripts/
+# ----------------------------------------------------------------------------
+minitool-shadowmaker-cve-cert-cc-package.zip
+*-cert-cc-package.zip
+
+# ----------------------------------------------------------------------------
+# 6. OS and editor noise
+# ----------------------------------------------------------------------------
+desktop.ini
+Thumbs.db
+.DS_Store
+*~
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# ----------------------------------------------------------------------------
+# 7. Working notes — keep private unless deliberately published
+# ----------------------------------------------------------------------------
+# These contain strategy, draft wording and judgement calls about the vendor.
+disclosure-playbook.md
+disclosure-timeline-log.md
+cert-cc-form-fields.md
+cert-cc-vince-submission.md
+vendor-email-FINAL.md
+vendor-email-LONG-alt.md
+
+# ----------------------------------------------------------------------------
+# 7b. Attack-surface documentation - hold until a fix ships
+# ----------------------------------------------------------------------------
+# method-reference.md maps ~97 methods of an unauthenticated SYSTEM interface,
+# including the destructive ones, with their argument signatures. It is not a
+# working exploit, so publishing it would not breach the commitment made to the
+# vendor - but the vendor's own fix is not due before 5.1, which means the
+# installed base is still exposed on the disclosure date. A method map with
+# signatures is the most useful single document an attacker could be handed in
+# that window. Hold it; un-ignore it once a fixed version has shipped.
+method-reference.md
+
+# handoff-vm-5.0-verification.md is an internal working brief: it names the
+# destructive methods, the lab target and which scripts to run.
+handoff-vm-5.0-verification.md
+
+# Submission working material - drafts of what was filed, not findings.
+CVE-submission-pack.md
+mitre-form-guide.md
+mitre-cna-lr-cna-container.json
+
+# Byte-identical duplicate of collect-evidence.ps1, pending deletion.
+collect-evidence-v2.ps1
+
+# Unidentified images - EVIDENCE-INDEX flags these as "label or remove before
+# publishing". Un-ignore individually once each one is identified.
+image/*.jpg
+image/*.jpeg
+
+# ----------------------------------------------------------------------------
+# What this leaves publishable
+# ----------------------------------------------------------------------------
+#   README.md
+#   MiniTool-ShadowMaker-Agent-advisory.md / .pdf
+#   advisory-as-sent-2026-08-31.pdf
+#   evidence-2026*/            (six collections, each with SHA256SUMS)
+#   image/Screenshot *.png     (installation screenshots)
+#   EVIDENCE-INDEX.md, MANIFEST-SHA256.txt
+#   build-advisory-pdf.py, collect-evidence.ps1
+#   .gitignore
+#
+# Before the first public push:
+#   git ls-files | sort        # read every line; anything unexpected, stop
+
+# ----------------------------------------------------------------------------
+# 8. Release-preparation scratch
+# ----------------------------------------------------------------------------
+# Draft posts, release notes and helper scripts written while preparing the
+# release. Working material, not findings.
+outputs/
+Claude outputs/
+*-draft.txt
+fd-post.txt
+RELEASE-NOTES.md
+prepare-release.ps1

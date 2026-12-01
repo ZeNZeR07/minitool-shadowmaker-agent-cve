@@ -1,0 +1,25 @@
+﻿
+
+DisplayName   : AgentService.exe
+Enabled       : True
+Direction     : Inbound
+Action        : Allow
+Profile       : Public
+RemoteAddress : Any
+LocalPort     : Any
+Protocol      : TCP
+Security      : NotRequired
+
+DisplayName   : AgentService.exe
+Enabled       : True
+Direction     : Inbound
+Action        : Allow
+Profile       : Public
+RemoteAddress : Any
+LocalPort     : Any
+Protocol      : UDP
+Security      : NotRequired
+
+
+
+

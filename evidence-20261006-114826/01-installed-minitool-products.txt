@@ -1,0 +1,17 @@
+﻿
+
+DisplayName     : MiniTool Partition Wizard Free 13.9
+DisplayVersion  : 13.9
+Publisher       : MiniTool Software Limited
+InstallDate     : 20261006
+InstallLocation : C:\Program Files\MiniTool Partition Wizard 13\
+
+DisplayName     : MiniTool ShadowMaker PW Edition
+DisplayVersion  : 4.8
+Publisher       : MiniTool Software Limited
+InstallDate     : 20261006
+InstallLocation : C:\Program Files\MiniTool ShadowMaker\
+
+
+
+

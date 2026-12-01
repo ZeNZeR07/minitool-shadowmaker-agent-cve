@@ -1,0 +1,21 @@
+﻿[
+    {
+        "LocalAddress":  "::",
+        "LocalPort":  6666,
+        "State":  2,
+        "OwningProcess":  3544,
+        "ProcessName":  "AgentService",
+        "ProcessPath":  null,
+        "RunsAs":  "\\"
+    },
+    {
+        "LocalAddress":  "::",
+        "LocalPort":  8080,
+        "State":  2,
+        "OwningProcess":  3544,
+        "ProcessName":  "AgentService",
+        "ProcessPath":  null,
+        "RunsAs":  "\\"
+    }
+]
+

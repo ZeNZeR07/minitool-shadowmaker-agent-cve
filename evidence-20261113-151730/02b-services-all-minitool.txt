@@ -1,0 +1,8 @@
+﻿
+Name               State   StartMode StartName   PathName                                                    
+----               -----   --------- ---------   --------                                                    
+MTAgentService     Running Auto      LocalSystem "C:\Program Files\MiniTool ShadowMaker\AgentService.exe"    
+MTSchedulerService Running Auto      LocalSystem "C:\Program Files\MiniTool ShadowMaker\SchedulerService.exe"
+
+
+

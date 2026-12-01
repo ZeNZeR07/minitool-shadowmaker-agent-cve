@@ -1,0 +1,112 @@
+﻿=== netsh advfirewall firewall show rule name=all verbose (filtered) ===
+
+  
+> Rule Name:                            AgentService.exe
+  ----------------------------------------------------------------------
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Public
+  Grouping:                             
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             UDP
+  LocalPort:                            Any
+  RemotePort:                           Any
+  Edge traversal:                       No
+> Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+  InterfaceTypes:                       Any
+  Security:                             NotRequired
+  Rule source:                          Local Setting
+  Action:                               Allow
+  
+> Rule Name:                            AgentService.exe
+  ----------------------------------------------------------------------
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Public
+  Grouping:                             
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             TCP
+  LocalPort:                            Any
+  RemotePort:                           Any
+  Edge traversal:                       No
+> Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+  InterfaceTypes:                       Any
+  Security:                             NotRequired
+  Rule source:                          Local Setting
+  Action:                               Allow
+  
+  Rule Name:                            Microsoft Store
+  ----------------------------------------------------------------------
+  Description:                          Microsoft Store
+  Enabled:                              Yes
+  Direction:                            In
+  Profiles:                             Domain,Private,Public
+  Grouping:                             Microsoft Store
+  LocalIP:                              Any
+  RemoteIP:                             Any
+  Protocol:                             Any
+  Edge traversal:                       Yes
+  InterfaceTypes:                       Any
+  Security:                             NotRequired
+
+
+
+
+=== netsh ... name="AgentService.exe" verbose ===
+
+Rule Name:                            AgentService.exe
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            In
+Profiles:                             Public
+Grouping:                             
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             UDP
+LocalPort:                            Any
+RemotePort:                           Any
+Edge traversal:                       No
+Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Allow
+
+Rule Name:                            AgentService.exe
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            In
+Profiles:                             Public
+Grouping:                             
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             TCP
+LocalPort:                            Any
+RemotePort:                           Any
+Edge traversal:                       No
+Program:                              C:\Program Files\MiniTool ShadowMaker\AgentService.exe
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Allow
+Ok.
+
+
+=== firewall profile state ===
+
+Domain Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Private Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Public Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+Ok.
+
+
