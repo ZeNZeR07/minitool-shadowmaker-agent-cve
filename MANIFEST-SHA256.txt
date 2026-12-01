@@ -12,9 +12,10 @@
 # Verify on Linux/macOS:
 #   awk '!/^#/ && NF {print $1"  "$3}' MANIFEST-SHA256.txt | sha256sum -c
 #
-# 16 files
+# 17 files
 
 c85cb202adf9b5214d5f384272542f11575c0b08bacfcb6a793c9e8cd2d8d330        5555  .gitignore
+d8de88bfcd603937b6687994bce1381ebf0cc0332af77b5c4cc6d9783bdad7af         644  .zenodo.json
 d93af388d1314670b9051bb6a3eec606874aef2b625fc1b91b13271fa8e5d2cc       47125  advisory-as-sent-2026-08-31.pdf
 ec0080cf2860cc7095fc795985d6c35ec755cd91206c4436d7a767158a8538ce        2891  build-advisory-pdf.py
 20be86e19da9a848a97d82ebb184cd637521aa0e982fa21a3284f3815acc36c8       10675  collect-evidence.ps1

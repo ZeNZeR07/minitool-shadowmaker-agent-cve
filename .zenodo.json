@@ -1,0 +1,9 @@
+{
+  "title": "MiniTool ShadowMaker Agent: unauthenticated SYSTEM-level control interface (CWE-306)",
+  "upload_type": "software",
+  "creators": [
+    { "name": "Rongrangsee, Atikan" }
+  ],
+  "description": "Security advisory and evidence for an unauthenticated, network-reachable JSON-RPC control interface in the MiniTool ShadowMaker Agent (AgentService.exe / MTAgentService) running as LocalSystem on TCP 6666 (CWE-306). Includes the advisory, read-only evidence collections with SHA-256 manifests, and mitigations. No exploit.",
+  "keywords": ["security advisory", "CWE-306", "MiniTool", "ShadowMaker", "missing authentication", "Windows"]
+}
